@@ -25,6 +25,8 @@ Mantenida de forma independiente por **[EverywhereIA](https://everywhereia.com/)
 - **[n8n vs Make con IA](https://everywhereia.com/agentes-ia/n8n-vs-make-automatizacion-ia.html)** — Costes reales, self-hosting y privacidad RGPD.
 - **[CrewAI vs LangGraph vs AutoGen](https://everywhereia.com/agentes-ia/crewai-vs-langgraph-vs-autogen.html)** — Frameworks multi-agente en producción.
 
+- **[superblood](https://github.com/yanstd888/superblood)** — Harness de agente de programación open source (MIT, en Blood) con control de cuota, fallback ante respuestas 429, scope-lock por tarea, redacción de secretos y supervisión por Telegram. Pre-alpha: aún no apto para claves reales.
+
 ## 🔍 RAG Híbrido, Bases Vectoriales y GEO
 - **[RAG Híbrido (BM25 + Vectores + Reranking)](https://everywhereia.com/prompts-rag/rag-hibrido-bm25-vectores.html)** — Conecta PDFs y facturas a LLMs sin alucinaciones.
 - **[pgvector vs Qdrant vs Pinecone](https://everywhereia.com/prompts-rag/qdrant-vs-pinecone-vs-pgvector.html)** — Comparativa técnica y costes de bases vectoriales.
